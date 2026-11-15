@@ -1,6 +1,6 @@
 /* Single data source for the portfolio. Edit here, nothing else needs to change. */
 window.SITE_DATA = {
-  updated: "2026-11-12",
+  updated: "2026-11-15",
   name: "Syed Khizar Rayaz",
   title: "Senior AI & Machine Learning Engineer",
   tagline: "Agentic AI for banking compliance, payment backends and trading apps. AI drafts, deterministic code decides, humans approve, everything is hash-chain audited.",
@@ -143,6 +143,8 @@ window.SITE_DATA = {
       stack: ["Node.js"] },
   ],
   writing: [
+    { title: "Flutter Web: don't send on a WebSocket before it is ready (LinkedIn)", date: "Nov 2026",
+      url: "https://www.linkedin.com/feed/update/urn:li:activity:7526540559751012352/" },
     { title: "Why your hash-chained audit log breaks on MySQL (and the one-line rule that fixes it)", date: "Oct 2026",
       url: "https://medium.com/@syedkhizarrayaz/why-your-hash-chained-audit-log-breaks-on-mysql-and-the-one-line-rule-that-fixes-it-8e3ed03033ee" },
     { title: "The order is the control: why my AI agent checks the rules before it asks the model", date: "Nov 2026",
