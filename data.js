@@ -1,6 +1,6 @@
 /* Single data source for the portfolio. Edit here, nothing else needs to change. */
 window.SITE_DATA = {
-  updated: "2026-11-15",
+  updated: "2026-11-23",
   name: "Syed Khizar Rayaz",
   title: "Senior AI & Machine Learning Engineer",
   tagline: "Agentic AI for banking compliance, payment backends and trading apps. AI drafts, deterministic code decides, humans approve, everything is hash-chain audited.",
@@ -32,6 +32,7 @@ window.SITE_DATA = {
         "Benchmarked 5 local LLMs for quote-anchored extraction on real bank data (1,505 incidents, 1,081 losses): winner hit 100% anchor survival with 0 hallucinated fields.",
         "Senior code reviews of 3 agent codebases (371 assertions, 127 checks, LLM-to-GBDT distillation pipeline); 19 ranked findings with reproduced bugs.",
         "Rebuilt the regulatory requirement agent with cloud/local/on-prem LLM routing, JSONL audit, PII masking and a thinking trail.",
+        "Designed the deployment architecture for the programme's AI agents (API gateway, per-use-case agent service, shared on-prem vLLM GPU service) after auditing 4 AML codebases; 34-page developer guide and 17-slide deck.",
       ],
       tags: ["FastAPI", "MySQL", "Angular", "Ollama", "OpenRouter", "scikit-learn", "Kubernetes"],
     },
@@ -43,7 +44,7 @@ window.SITE_DATA = {
         "~155 authored commits across 4 repositories in 10 months; ~30.8k lines added to the core banking backend.",
         "Greenfield AI onboarding backend: email cadence automation, bank-statement OCR/RAG validation with PII masking, FCM push, Dockerized to AWS ECS.",
         "Two payment rails end-to-end: Treezor (wallets, cards, PCI mTLS, 3DS/SCA) and Moonrise (accounts, ledger, transfers with idempotency and locks).",
-        "Bird SMS to Brevo email migration with lifecycle crons and unsubscribe webhooks; AML Q2-2026 regulatory export; CCL statement APIs with PDF generation.",
+        "Bird SMS to Brevo email migration with lifecycle crons and unsubscribe webhooks; AML Q2-2026 regulatory export; CCL statement APIs with PDF and Excel exports.",
       ],
       tags: ["Node.js", "FastAPI", "MongoDB", "Redis", "ChromaDB", "AWS ECS", "Treezor", "Moonrise"],
     },
@@ -156,7 +157,7 @@ window.SITE_DATA = {
   ],
   education: [
     { school: "Istanbul Okan University", degree: "MSc Artificial Intelligence Engineering (with Thesis, English)", dates: "Sep 2026 – 2028 (expected)",
-      note: "Design of AI Systems · Image Processing · Decision Making & Robotics" },
+      note: "Design of AI Systems · Image Processing · Decision Making & Robotics · Seminar: source-grounded LLM extraction of operational-risk loss narratives" },
     { school: "University of Karachi (UBIT)", degree: "BSc Computer Science", dates: "2020 – 2023", note: "" },
   ],
   certifications: [
