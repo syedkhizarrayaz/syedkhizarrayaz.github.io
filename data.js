@@ -1,6 +1,6 @@
 /* Single data source for the portfolio. Edit here, nothing else needs to change. */
 window.SITE_DATA = {
-  updated: "2026-11-23",
+  updated: "2026-11-29",
   name: "Syed Khizar Rayaz",
   title: "Senior AI & Machine Learning Engineer",
   tagline: "Agentic AI for banking compliance, payment backends and trading apps. AI drafts, deterministic code decides, humans approve, everything is hash-chain audited.",
@@ -44,7 +44,7 @@ window.SITE_DATA = {
         "~155 authored commits across 4 repositories in 10 months; ~30.8k lines added to the core banking backend.",
         "Greenfield AI onboarding backend: email cadence automation, bank-statement OCR/RAG validation with PII masking, FCM push, Dockerized to AWS ECS.",
         "Two payment rails end-to-end: Treezor (wallets, cards, PCI mTLS, 3DS/SCA) and Moonrise (accounts, ledger, transfers with idempotency and locks).",
-        "Bird SMS to Brevo email migration with lifecycle crons and unsubscribe webhooks; AML Q2-2026 regulatory export; CCL statement APIs with PDF and Excel exports.",
+        "Bird SMS to Brevo email migration with lifecycle crons and unsubscribe webhooks; AML Q2-2026 regulatory export; statement APIs with unified PDF/XLSX downloads across backend, CRM and admin panel.",
       ],
       tags: ["Node.js", "FastAPI", "MongoDB", "Redis", "ChromaDB", "AWS ECS", "Treezor", "Moonrise"],
     },
@@ -91,6 +91,9 @@ window.SITE_DATA = {
     },
   ],
   projects: [
+    { name: "RegMap", kind: "AI · Fine-tuning", status: "Hackathon entry", url: "https://huggingface.co/syedkhizarrayaz/RegMap-Qwen3-1.7B-GGUF",
+      desc: "LoRA fine-tune of Qwen3-1.7B that maps regulatory obligations to bank controls and flags GAPs; 1.1 GB Q4_K_M GGUF running on a CPU laptop via Ollama. On 30 held-out circulars: obligation F1 73% → 92%, control mapping 15% → 66%, GAPs caught 1/62 → 23/62. Built for the Qwen Local Hackathon (Nov 2026).",
+      stack: ["Qwen3", "LoRA", "GGUF", "Ollama", "Streamlit"] },
     { name: "Loss Data Analysis Agent", kind: "AI · GRC", status: "Demo-ready",
       desc: "Virtual operational-risk analyst: enrichment, gap loop, root cause, impact, action plan, review and monitoring. Append-only hash-chained evidence vault, 56/56 tests, ~45 endpoints.",
       stack: ["FastAPI", "MySQL 8", "Angular 19", "Ollama", "Docker/K8s"] },
@@ -144,6 +147,8 @@ window.SITE_DATA = {
       stack: ["Node.js"] },
   ],
   writing: [
+    { title: "RegMap: a 1.7B model that maps regulations to bank controls on a laptop (LinkedIn demo)", date: "Nov 2026",
+      url: "https://www.linkedin.com/feed/update/urn:li:activity:7532488460012609536/" },
     { title: "Flutter Web: don't send on a WebSocket before it is ready (LinkedIn)", date: "Nov 2026",
       url: "https://www.linkedin.com/feed/update/urn:li:activity:7526540559751012352/" },
     { title: "Why your hash-chained audit log breaks on MySQL (and the one-line rule that fixes it)", date: "Oct 2026",
@@ -165,7 +170,7 @@ window.SITE_DATA = {
     "Oracle Cloud Infrastructure Certified AI Foundations Associate",
   ],
   skills: {
-    "AI / ML": ["Agentic AI", "RAG & semantic search", "LLM routing (OpenAI, Claude, Gemini, OpenRouter, Ollama, vLLM)", "Fine-tuning & distillation", "Anomaly detection", "Computer vision & OCR", "Evaluation harnesses", "PII masking"],
+    "AI / ML": ["Agentic AI", "RAG & semantic search", "LLM routing (OpenAI, Claude, Gemini, OpenRouter, Ollama, vLLM)", "LoRA fine-tuning & GGUF quantization", "Distillation", "Anomaly detection", "Computer vision & OCR", "Evaluation harnesses", "PII masking"],
     "Backend": ["FastAPI", "Django", "Flask", "Node.js / Express", "Dart Shelf", "Redis", "Kafka", "OAuth2 / JWT", "mTLS", "WebSockets"],
     "Mobile & Web": ["Flutter / Dart", "React Native / Expo", "React", "Next.js 15", "Angular 19", "TypeScript", "PHP / CodeIgniter", "Shopify Liquid", "Three.js"],
     "Cloud & DevOps": ["AWS (EC2, S3, ECS, Textract)", "Docker & Compose", "Kubernetes", "Jenkins", "CI/CD", "DigitalOcean"],
