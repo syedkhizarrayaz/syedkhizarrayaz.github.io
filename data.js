@@ -1,6 +1,6 @@
 /* Single data source for the portfolio. Edit here, nothing else needs to change. */
 window.SITE_DATA = {
-  updated: "2026-12-06",
+  updated: "2026-12-13",
   name: "Syed Khizar Rayaz",
   title: "Senior AI & Machine Learning Engineer",
   tagline: "Agentic AI for banking compliance, payment backends and trading apps. AI drafts, deterministic code decides, humans approve, everything is hash-chain audited.",
@@ -16,7 +16,7 @@ window.SITE_DATA = {
   metrics: [
     { value: 10, suffix: "", label: "agentic-AI use cases owned for banks" },
     { value: 155, prefix: "~", suffix: "", label: "commits for one fintech client in 10 months" },
-    { value: 569, suffix: "", label: "automated checks across my last three agents" },
+    { value: 664, suffix: "", label: "automated checks across my last three agents" },
     { value: 6, suffix: "", label: "production sites and apps shipped in 2026" },
     { value: 3, suffix: "+", label: "years building production AI" },
     { value: 33, suffix: "", label: "agentic-AI use-case specifications authored" },
@@ -28,7 +28,7 @@ window.SITE_DATA = {
       dates: "Sep 2024 – Present",
       points: [
         "Own 10 assigned use cases (8 operational-risk/GRC, 2 AML); AML alert prioritization, AI case summary and transaction network analysis are production-ready, ScanX and Loss Data agents demo-ready.",
-        "Built the Loss Data Analysis Agent end-to-end: FastAPI, MySQL 8, Angular 19, OAuth2/JWT, ~45 endpoints, 71 tests, SHA-256 hash-chained evidence vault, citation-gated Simple analysis tier; deployed on Kubernetes for a bank demo.",
+        "Built the Loss Data Analysis Agent end-to-end: FastAPI, MySQL 8, Angular 19, OAuth2/JWT, ~45 endpoints, 166 tests, SHA-256 hash-chained evidence vault, a two-endpoint API that returns citation-gated Basic/Advanced case reports to any GRC platform; deployed on Kubernetes for a bank demo.",
         "Benchmarked 5 local LLMs for quote-anchored extraction on real bank data (1,505 incidents, 1,081 losses): winner hit 100% anchor survival with 0 hallucinated fields.",
         "Senior code reviews of 3 agent codebases (371 assertions, 127 checks, LLM-to-GBDT distillation pipeline); 19 ranked findings with reproduced bugs.",
         "Rebuilt the regulatory requirement agent with cloud/local/on-prem LLM routing, JSONL audit, PII masking and a thinking trail.",
@@ -44,7 +44,7 @@ window.SITE_DATA = {
         "~155 authored commits across 4 repositories in 10 months; ~30.8k lines added to the core banking backend.",
         "Greenfield AI onboarding backend: email cadence automation, bank-statement OCR/RAG validation with PII masking, FCM push, Dockerized to AWS ECS.",
         "Two payment rails end-to-end: Treezor (wallets, cards, PCI mTLS, 3DS/SCA) and Moonrise (accounts, ledger, transfers with idempotency and locks).",
-        "Bird SMS to Brevo email migration with lifecycle crons and unsubscribe webhooks; AML Q2-2026 regulatory export; statement APIs with unified PDF/XLSX downloads across backend, CRM and admin panel.",
+        "Bird SMS to Brevo email migration with lifecycle crons and unsubscribe webhooks; AML Q2-2026 regulatory export; statement APIs with unified PDF/XLSX downloads and session-bound CSRF protection across backend, CRM and admin panel.",
       ],
       tags: ["Node.js", "FastAPI", "MongoDB", "Redis", "ChromaDB", "AWS ECS", "Treezor", "Moonrise"],
     },
@@ -95,7 +95,7 @@ window.SITE_DATA = {
       desc: "LoRA fine-tune of Qwen3-1.7B that maps regulatory obligations to bank controls and flags GAPs; 1.1 GB Q4_K_M GGUF running on a CPU laptop via Ollama. On 30 held-out circulars: obligation F1 73% → 92%, control mapping 15% → 66%, GAPs caught 1/62 → 23/62. Built for the Qwen Local Hackathon (Nov 2026).",
       stack: ["Qwen3", "LoRA", "GGUF", "Ollama", "Streamlit"] },
     { name: "Loss Data Analysis Agent", kind: "AI · GRC", status: "Demo-ready",
-      desc: "Virtual operational-risk analyst: enrichment, gap loop, root cause, impact, action plan, review and monitoring. Append-only hash-chained evidence vault, 71 tests, ~45 endpoints; Simple (one citation-gated LLM call) and Advanced analysis tiers.",
+      desc: "Virtual operational-risk analyst: enrichment, gap loop, root cause, impact, action plan, review and monitoring. Append-only hash-chained evidence vault, 166 tests, ~45 endpoints; v2 API: two endpoints return citation-gated Basic and Advanced case reports as HTML for any GRC platform.",
       stack: ["FastAPI", "MySQL 8", "Angular 19", "Ollama", "Docker/K8s"] },
     { name: "AML Alert Prioritization & Case Analysis", kind: "AI · AML", status: "Production",
       desc: "Random-forest alert scoring (100 trees, imbalanced-learn) plus a GenAI investigation narrative with an evaluator agent and optional JWT.",
@@ -147,6 +147,8 @@ window.SITE_DATA = {
       stack: ["Node.js"] },
   ],
   writing: [
+    { title: "Migration runner split SQL on ';': a semicolon in a comment broke the deploy (LinkedIn)", date: "Dec 2026",
+      url: "https://www.linkedin.com/feed/update/urn:li:activity:7536777289993183232/" },
     { title: "RegMap: a 1.7B model that maps regulations to bank controls on a laptop (LinkedIn demo)", date: "Nov 2026",
       url: "https://www.linkedin.com/feed/update/urn:li:activity:7532488460012609536/" },
     { title: "Flutter Web: don't send on a WebSocket before it is ready (LinkedIn)", date: "Nov 2026",
@@ -162,7 +164,7 @@ window.SITE_DATA = {
   ],
   education: [
     { school: "Istanbul Okan University", degree: "MSc Artificial Intelligence Engineering (with Thesis, English)", dates: "Sep 2026 – 2028 (expected)",
-      note: "Design of AI Systems · Image Processing · Decision Making & Robotics · Seminar: source-grounded LLM extraction of operational-risk loss narratives" },
+      note: "Design of AI Systems · Image Processing · Decision Making & Robotics · Seminar: source-grounded LLM extraction of operational-risk loss narratives (code: github.com/syedkhizarrayaz/anchor-or-drop)" },
     { school: "University of Karachi (UBIT)", degree: "BSc Computer Science", dates: "2020 – 2023", note: "" },
   ],
   certifications: [
