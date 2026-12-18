@@ -1,9 +1,9 @@
 /* Single data source for the portfolio. Edit here, nothing else needs to change. */
 window.SITE_DATA = {
-  updated: "2026-12-13",
+  updated: "2026-12-18",
   name: "Syed Khizar Rayaz",
-  title: "Senior AI & Machine Learning Engineer",
-  tagline: "Agentic AI for banking compliance, payment backends and trading apps. AI drafts, deterministic code decides, humans approve, everything is hash-chain audited.",
+  title: "AI Engineer for Regulated Finance",
+  tagline: "Agentic AI for AML, GRC and compliance in banks and fintech: audit-ready LLM systems and on-prem models. AI drafts, deterministic code decides, humans approve, everything is hash-chain audited.",
   location: "Istanbul, Türkiye (UTC+3) · from Karachi, Pakistan",
   email: "khizar.rayaz98@gmail.com",
   cv: "Syed_Khizar_Rayaz_CV.pdf",
@@ -63,7 +63,7 @@ window.SITE_DATA = {
     {
       company: "Alpha AI Digital Solutions",
       role: "Software Engineer (Application Developer) · Freelance, part-time",
-      dates: "Dec 2025 – Present",
+      dates: "Dec 2025 – May 2026",
       points: [
         "PriceWise: React Native/Expo grocery price-comparison app with Google Places store discovery (5–50 mile radius), GPT-4 price prediction, Node API on DigitalOcean and a Selenium scraper.",
         "Automated CI/CD pipeline for RAIS, cutting deployment effort and time by 70%.",
